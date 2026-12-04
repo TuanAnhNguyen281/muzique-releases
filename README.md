@@ -35,6 +35,18 @@ Remix, DJ set, nhạc indie trên SoundCloud — trong một trình phát gọn 
 
 ## Ảnh màn hình
 
+### Android
+
+<p align="center">
+  <img src="screenshots/m-home.png" alt="Trang chủ" width="200">&nbsp;
+  <img src="screenshots/m-nowplaying.png" alt="Đang phát" width="200">&nbsp;
+  <img src="screenshots/m-artist.png" alt="Trang nghệ sĩ" width="200">&nbsp;
+  <img src="screenshots/m-login.png" alt="Đăng nhập" width="200">
+  <br><sub>Trang chủ · Đang phát (vuốt sang để xem lời) · Trang nghệ sĩ · Đăng nhập</sub>
+</p>
+
+### Windows
+
 <p align="center">
   <img src="screenshots/spectrum.png" alt="Chế độ Spectrum" width="900">
   <br><sub>Chế độ Spectrum</sub>
