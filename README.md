@@ -39,16 +39,16 @@ Remix, DJ set, nhạc indie trên SoundCloud — trong một trình phát gọn 
 
 <table>
   <tr>
+    <td width="50%"><img src="screenshots/lyrics.png" alt="Lời bài hát"><br><sub><b>Lời bài hát</b> — chạy theo nhạc, chỉnh nhịp, cỡ chữ, chọn bản lời <i>(ảnh dùng lời mẫu)</i></sub></td>
     <td width="50%"><img src="screenshots/spectrum.png" alt="Chế độ Spectrum"><br><sub><b>Spectrum</b> — sóng nhạc theo nhịp, 4 kiểu hiển thị</sub></td>
+  </tr>
+  <tr>
     <td width="50%"><img src="screenshots/eq.png" alt="Đang phát và EQ"><br><sub><b>Đang phát · EQ 10 dải</b></sub></td>
-  </tr>
-  <tr>
     <td width="50%"><img src="screenshots/artist.png" alt="Trang nghệ sĩ"><br><sub><b>Trang nghệ sĩ</b> — gõ <code>@tên-nghệ-sĩ</code> hoặc dán link</sub></td>
-    <td width="50%"><img src="screenshots/backgrounds.png" alt="Hình nền"><br><sub><b>Hình nền</b> — theo ảnh bìa, ảnh có sẵn hoặc ảnh của bạn</sub></td>
   </tr>
   <tr>
+    <td width="50%"><img src="screenshots/backgrounds.png" alt="Hình nền"><br><sub><b>Hình nền</b> — theo ảnh bìa, ảnh có sẵn hoặc ảnh của bạn</sub></td>
     <td width="50%"><img src="screenshots/login.png" alt="Đăng nhập"><br><sub><b>Đăng nhập</b> — hoặc dùng ngay không cần tài khoản</sub></td>
-    <td width="50%"><img src="screenshots/home.png" alt="Trang chủ"><br><sub><b>Trang chủ</b> — phổ biến tuần này, mới thêm vào kho</sub></td>
   </tr>
 </table>
 
