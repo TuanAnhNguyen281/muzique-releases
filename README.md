@@ -30,6 +30,8 @@ Remix, DJ set, nhạc indie trên SoundCloud — trong một trình phát gọn 
 | 🎚 **EQ 10 dải** | 31 Hz → 16 kHz, ±12 dB, kèm sẵn Bass, Giọng hát, Pop, Rock, EDM, Acoustic… |
 | ♬ **Hát karaoke** | Bớt giọng ca sĩ chỉ với một nút, cắm micro hát theo lời chạy trên màn hình. |
 | ✦ **Daily Mix & thống kê** | Mix mới mỗi ngày, xem bạn nghe gì nhiều nhất. |
+| ▶ **Nhạc từ YouTube** | Dán link YouTube / YouTube Music là phát, thích và thêm playlist như bài SoundCloud. |
+| 🔒 **Nghe nền trên Android** | Tắt màn hình nhạc vẫn chạy; điều khiển ngay trên thanh thông báo và màn hình khoá. |
 | ⏯ **Phím media** | Phát/tạm dừng, chuyển bài, tua ±10 giây bằng phím trên bàn phím. |
 | 🪶 **Tiết kiệm RAM** | Một công tắc trong Cài đặt cho máy cấu hình thấp. |
 
@@ -82,11 +84,13 @@ Remix, DJ set, nhạc indie trên SoundCloud — trong một trình phát gọn 
 ### 2. Tìm và thêm nhạc
 - Gõ tên bài vào ô tìm kiếm (**Ctrl + K** trên máy tính) để tìm trong kho nhạc Muzique.
 - Dán **link SoundCloud** (bài hát, playlist, trang nghệ sĩ) vào ô tìm kiếm → bài được thêm vào kho chung cho mọi người.
+- Dán **link YouTube / YouTube Music** (từng video) để phát bài từ YouTube; video hiện ở khung nhỏ. EQ, Karaoke và Spectrum chỉ dùng với bài SoundCloud.
 - Gõ **`@tên-nghệ-sĩ`** rồi nhấn Enter để mở trang nghệ sĩ, ví dụ `@renard_ngx`.
 
 ### 3. Phát nhạc
 - Bấm vào bài để phát; bấm **♥** để thích, **＋** ở mục Thư viện để tạo playlist.
 - Bấm vào thanh phát bên dưới để mở **màn hình Đang phát** (trên Android: chạm vào thanh phát; nút ⌄ hoặc nút Quay lại để thu nhỏ).
+- Trên Android: ra màn hình chính hoặc khoá máy nhạc vẫn phát; điều khiển trên thanh thông báo / màn hình khoá (lần đầu chọn **Cho phép** khi app hỏi quyền thông báo).
 - Phím tắt trên máy tính:
 
   | Phím | Tác dụng |
