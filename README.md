@@ -31,6 +31,7 @@ Remix, DJ set, nhạc indie trên SoundCloud — trong một trình phát gọn 
 | ♬ **Hát karaoke** | Bớt giọng ca sĩ chỉ với một nút, cắm micro hát theo lời chạy trên màn hình. |
 | ✦ **Daily Mix & thống kê** | Mix mới mỗi ngày, xem bạn nghe gì nhiều nhất. |
 | ▶ **Nhạc từ YouTube** | Dán link YouTube / YouTube Music là phát, thích và thêm playlist như bài SoundCloud. |
+| 📺 **Android TV** | Cùng file apk cài được trên TV: giao diện bản máy tính, điều khiển bằng remote. |
 | 🔒 **Nghe nền trên Android** | Tắt màn hình nhạc vẫn chạy; điều khiển ngay trên thanh thông báo và màn hình khoá. |
 | ⏯ **Phím media** | Phát/tạm dừng, chuyển bài, tua ±10 giây bằng phím trên bàn phím. |
 | 🪶 **Tiết kiệm RAM** | Một công tắc trong Cài đặt cho máy cấu hình thấp. |
@@ -74,6 +75,11 @@ Remix, DJ set, nhạc indie trên SoundCloud — trong một trình phát gọn 
 **Android 7.0 trở lên**
 1. Tải `Muzique.apk` ở nút phía trên.
 2. Mở file, cho phép **cài ứng dụng không rõ nguồn gốc** khi Android hỏi.
+
+**Android TV**
+1. Trên TV, cài ứng dụng **Downloader** (có trên Google Play của TV).
+2. Trong Downloader nhập link `https://github.com/TuanAnhNguyen281/muzique-releases/releases/latest/download/Muzique.apk`, tải về rồi cài.
+3. Mở **Muzique** trong danh sách ứng dụng của TV. Remote: mũi tên để di chuyển, **OK** để chọn, **giữ OK** để mở menu bài, **Back** để quay lại.
 
 ## Hướng dẫn sử dụng
 
